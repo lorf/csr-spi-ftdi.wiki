@@ -25,6 +25,7 @@
 * [USBSPI programmer based on Stellaris Launchpad]
   (https://github.com/Frans-Willem/CsrUsbSpiDeviceRE) by Frans-Willem
   Hardijzer, for Windows;
+   * [Port to Tiva C Launchpad](https://github.com/raplin/CsrUsbSpiDeviceRE)
 * [pypickit](https://code.google.com/p/pypickit/) contains code to flash CSR
   BC2 and BC3 chips using PicKit2.
 * [Program to download and run code on CSR1010]
